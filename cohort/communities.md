@@ -1,0 +1,3 @@
+Name: Mohamed Abdi
+Location: Dadaab, Dagahaley
+Course: Full-Stack Software Engineering - Week 0My CommunitiesMy Family and Friends Community - The people who support me every day.My Dadaab Community - My neighbours and people in Dagahaley.My Learning Community - My classmates and teachers in this course.My Online Community - GitHub and other developers learning to code.What I LearnedA community is a group of people who help each other, share ideas, and grow together. As a developer, I will learn with my community, ask questions, and help others too.My GoalTo finish this course, build projects, and join the developer community.
