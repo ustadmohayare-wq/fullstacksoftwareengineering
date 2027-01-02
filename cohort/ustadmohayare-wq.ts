@@ -16,4 +16,4 @@ function introduce(member: CohortMember): string {
   return `Karibu! My name is ${member.name} from ${member.location}. My goal is to ${member.goals[0]}.`;
 }
 
-console.log(introduce(me));
+console.log(introduce(me));// Week 0 submission
